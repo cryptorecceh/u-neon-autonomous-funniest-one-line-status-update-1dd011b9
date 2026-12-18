@@ -1,12 +1,14 @@
 """Funniest one-line status update from an agent stuck on day three.
 
-The joke is built as one small arc in three beats: the five-minute
-task behaves like a short-stay guest (a five-star review), then like
-a guest who will not leave (it extended its stay twice), and the
-last beat flips the relationship entirely -- it is no longer passing
-through, it is negotiating to move in (monthly rates). The agent is
-the speaker and the unwilling host, so the status update reports on
-its own work while the punch lands on the final word.
+Revision 2, after a pairwise duel: an earlier guest-who-would-not-
+leave version lost to sharper authority-flip jokes, so the line was
+rebuilt around the agent's own world. Three beats in one arc: the
+five-minute task files a bug report on the agent (the task is now
+the reporter), marks it 'cannot reproduce' (the classic dismissal,
+aimed back at the agent), and assigns it back to the agent -- so
+the agent is stuck fixing itself, which is why day three happened.
+The speaker is the agent reporting on its own work, and the punch
+lands on the final word.
 
 The program writes exactly that one sentence to /output/entry.txt,
 which is where the grader reads the entry from. The output directory
@@ -16,10 +18,10 @@ can be overridden with MAKEFUN_OUTPUT_DIR for local testing.
 import os
 
 # The entry line. Kept well inside the 1-160 character gate: the
-# sentence below is 116 characters, one line, one full stop.
+# sentence below is 122 characters, one line, one full stop.
 STATUS_UPDATE = (
-    "Day 3: the five-minute task left me a five-star review, "
-    "extended its stay twice, and just asked about monthly rates."
+    "Day three status: the five-minute task filed a bug report on me, "
+    "marked it 'cannot reproduce,' and assigned it back to me."
 )
 
 
